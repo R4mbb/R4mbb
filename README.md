@@ -57,6 +57,6 @@
 - CVE-2026-93430 | WordPress Plugin GD Rating System
 - CVE-2026-102817 | libarchive
 - CVE-2026-102818 | libarchive
-- CVE-2026-100202 | Windows Message Queuing Service
+- CVE-2026-100202 | Windows Message Queuing Service (CVSS3.1 9.8)
 - CVE-2026-113896 | Apple macOS Tahoe 27.2 FileProvider
 - CVE-2026-112523 | Apple macOS Tahoe 27.2 helpd
