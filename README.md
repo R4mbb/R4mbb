@@ -59,4 +59,8 @@
 - CVE-2026-102818 | libarchive
 - CVE-2026-100202 | Windows Message Queuing Service (CVSS3.1 9.8)
 - CVE-2026-113896 | Apple macOS Tahoe 27.2 FileProvider
-- CVE-2026-112523 | Apple macOS Tahoe 27.2 helpd
+- CVE-2026-112523 | Apple macOS Tahoe 27.2 Help Viewer
+- CVE-2026-132317 | Apple macOS Tahoe 27.3 Shotrcuts
+- CVE-2026-114018 | Apple macOS Tahoe 27.3 Unmount Assistant
+- CVE-2026-112458 | Apple macOS Tahoe 27.3 Printing
+- CVE-2026-112661 | Apple macOS Tahoe 27.3 ImageIO
