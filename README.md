@@ -64,3 +64,4 @@
 - CVE-2026-114018 | Apple macOS Golden Gate 27.3 Unmount Assistant
 - CVE-2026-112458 | Apple macOS Golden Gate 27.3 Printing
 - CVE-2026-112661 | Apple macOS Golden Gate 27.3 ImageIO
+- CVE-2026-15976  | sglang (CVSS3.1 9.8)
